@@ -15,3 +15,4 @@ This project focuses on long-term wealth creation using a moat-based investment 
 
 ## Project Files
 - Equity Research Report (PDF)
+- Supported Excel files
